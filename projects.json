@@ -6,7 +6,7 @@
     "title": "Talking Heads",
     "url": "//github.com/kirbycope/godot-talking-heads",
     "play": "//timothycope.com/godot-talking-heads",
-    "text": "Lip sync and expressions for Godot 4.8: a TalkingHead node that moves a character's viseme shape keys from Rhubarb Lip Sync cues or the voice's loudness.",
+    "text": "Lip sync, expressions and blinks for Godot 4.8: a TalkingHead node that moves a character's viseme and blink shape keys from Rhubarb Lip Sync cues or the voice's loudness.",
     "goal": "To make a character's mouth move with what it says, from a recorded line or from how loud it is.",
     "small": "Godot",
     "category": "game"
