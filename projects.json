@@ -1,5 +1,17 @@
 [
   {
+    "created": "Nov 2026",
+    "thumbnail": "godot-talking-heads.png",
+    "preview": "godot-talking-heads.mp4",
+    "title": "Talking Heads",
+    "url": "//github.com/kirbycope/godot-talking-heads",
+    "play": "//timothycope.com/godot-talking-heads",
+    "text": "Lip sync and expressions for Godot 4.8: a TalkingHead node that moves a character's viseme shape keys from Rhubarb Lip Sync cues or the voice's loudness.",
+    "goal": "To make a character's mouth move with what it says, from a recorded line or from how loud it is.",
+    "small": "Godot",
+    "category": "game"
+  },
+  {
     "created": "Oct 2026",
     "thumbnail": "break-all-things-bedrock.png",
     "preview": "break-all-things-bedrock.mp4",
