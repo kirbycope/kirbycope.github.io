@@ -7,8 +7,8 @@
     "url": "//github.com/kirbycope/wow-flight-deck",
     "play": "//timothycope.com/wow-flight-deck",
     "view": "//www.curseforge.com/wow/addons/flight-deck",
-    "text": "A poker roguelike World of Warcraft addon dealt on every flight path: eight antes of hands scored Chips x Mult, trinkets and Flight Manuals from a layover shop, and storms that ground a suit. The browser demo runs the addon's own Lua in WebAssembly.",
-    "goal": "To turn a flight path into a card game.",
+    "text": "A poker roguelike World of Warcraft addon played during a flight path.",
+    "goal": "To create a WoW addon that is also playable on the web.",
     "small": "Lua",
     "category": "game"
   },
