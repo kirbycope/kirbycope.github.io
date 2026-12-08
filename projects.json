@@ -1,6 +1,19 @@
 [
   {
     "created": "Nov 2026",
+    "thumbnail": "wow-flight-deck.png",
+    "preview": "wow-flight-deck.mp4",
+    "title": "Flight Deck",
+    "url": "//github.com/kirbycope/wow-flight-deck",
+    "play": "//timothycope.com/wow-flight-deck",
+    "view": "//www.curseforge.com/wow/addons/flight-deck",
+    "text": "A poker roguelike World of Warcraft addon dealt on every flight path: eight antes of hands scored Chips x Mult, trinkets and Flight Manuals from a layover shop, and storms that ground a suit. The browser demo runs the addon's own Lua in WebAssembly.",
+    "goal": "To turn a flight path into a card game.",
+    "small": "Lua",
+    "category": "game"
+  },
+  {
+    "created": "Nov 2026",
     "thumbnail": "godot-talking-heads.png",
     "preview": "godot-talking-heads.mp4",
     "title": "Talking Heads",
