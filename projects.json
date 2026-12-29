@@ -1,5 +1,16 @@
 [
   {
+    "created": "Dec 2026",
+    "thumbnail": "structure-kits-bedrock.png",
+    "title": "Structure Kits (Bedrock)",
+    "url": "//github.com/kirbycope/structure-kits-bedrock",
+    "view": "//www.planetminecraft.com/mod/structure-kits-bedrock-addon/",
+    "text": "Buildings you hold in your hand, place as a ghost and build with a touch, for Minecraft Bedrock Edition.",
+    "goal": "To place a whole building from the hand, and see where it goes first.",
+    "small": "MCAddon",
+    "category": "game"
+  },
+  {
     "created": "Nov 2026",
     "thumbnail": "wow-flight-deck.png",
     "preview": "wow-flight-deck.mp4",
